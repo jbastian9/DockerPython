@@ -1,8 +1,7 @@
-from sqlalchemy.orm import declarative_base
+from app.db import Base
+
 import os
 import importlib
-
-Base = declarative_base()
 
 # Importar dinámicamente todos los módulos en esta carpeta (todos los archivos .py excepto __init__.py)
 models_dir = os.path.dirname(__file__)

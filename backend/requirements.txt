@@ -14,6 +14,7 @@ pydantic-settings       # Manejo avanzado de configuraciones con Pydantic
 email-validator         # Validación robusta para emails
 python-multipart        # Soporte para recibir archivos por formularios (form-data)
 aiofiles                # Manejo asíncrono de archivos (uploads, lecturas)
+python-dotenv           # Para cargar variables de entorno desde .env
 
 # --- Auth ---
 python-jose[cryptography]  # JWT y criptografía (para auth y seguridad)
