@@ -1,0 +1,23 @@
+# Python
+
+**pycache**/
+_.py[cod]
+_.log
+_.db
+_.sqlite3
+_.env
+_.env.\*
+
+# Varios
+
+.vscode/
+.idea/
+_.swp
+_.bak
+_.tmp
+_.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+coverage/

@@ -1,0 +1,38 @@
+# --- Core FastAPI ---
+fastapi                 # Framework web moderno y rápido para APIs
+uvicorn[standard]       # Servidor ASGI rápido para correr FastAPI
+
+# --- ORM & DB ---
+sqlalchemy              # ORM para interacción con base de datos
+asyncpg                 # Driver asíncrono para PostgreSQL (útil con SQLAlchemy async)
+psycopg2-binary         # Driver tradicional para PostgreSQL (sin async)
+alembic                 # Herramienta para migraciones de base de datos
+
+# --- Config & Validation ---
+pydantic                # Validación y parsing de datos (FastAPI lo usa mucho)
+pydantic-settings       # Manejo avanzado de configuraciones con Pydantic
+email-validator         # Validación robusta para emails
+python-multipart        # Soporte para recibir archivos por formularios (form-data)
+aiofiles                # Manejo asíncrono de archivos (uploads, lecturas)
+
+# --- Auth ---
+python-jose[cryptography]  # JWT y criptografía (para auth y seguridad)
+passlib[bcrypt]            # Hashing seguro para contraseñas
+
+# --- Async tasks & cache ---
+celery                  # Sistema de tareas asíncronas distribuidas
+redis                   # Cliente Redis para Celery y cache
+aiosmtplib              # Envío asíncrono de emails con SMTP
+
+# --- Testing ---
+pytest                  # Framework para testing
+httpx                   # Cliente HTTP asíncrono para pruebas y requests
+
+# --- Dev Tools / Calidad ---
+black                   # Formateador automático de código
+isort                   # Ordenador automático de importaciones
+flake8                  # Linter para estilo y errores de código
+
+# --- Docs ---
+sphinx                  # Generador de documentación (docstrings)
+mkdocs                  # Generador de documentación estática tipo sitio web
